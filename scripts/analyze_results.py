@@ -1,8 +1,3 @@
-"""Phase 3: tables, charts, blinded hallucination sheet and failure-case export.
-Reads ONLY the saved result files (results/test_trace.jsonl, results/tau.json).
-
-  python scripts/analyze_results.py --results_dir results --out_dir analysis_outputs
-"""
 import argparse
 import json
 import os
@@ -14,7 +9,7 @@ from erag.analysis import (NAMES, SYSTEMS, load_trace, metrics_with_ci, outcomes
                            paired_tests, per_dataset, sweep, tau_grid)
 from erag.config import RunConfig, SEED  # noqa: E402
 
-# Categorical slots 1-4 of the validated default palette (light mode), fixed order per system.
+
 COLORS = {"A": "#257de0", "B": "#f47230", "C": "#00b894", "D": "#f2a600"}
 INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
 

@@ -1,5 +1,3 @@
-"""Supplementary checks computed from the saved traces (written to extra.json):
-grader quality, a matched-coverage random-abstention baseline, and re-search effects."""
 import json, os, sys
 import numpy as np
 from scipy.stats import rankdata

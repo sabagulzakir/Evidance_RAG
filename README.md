@@ -1,7 +1,5 @@
 # Evidence-Checked RAG for Reducing Hallucination in Medical Question Answering
 
-> **Research prototype, not medical advice.** Do not use the outputs for diagnosis or treatment.
-
 **[Open the demo page](https://evidence-checked-rag.vercel.app)** to browse all 300 test questions (saved results, not a live model).
 
 Does it help if a RAG system checks its evidence before it answers? This project compares four question-answering systems on 300 medical exam questions, using one small open model.
@@ -84,9 +82,3 @@ docs/              architecture figure, error analysis, references
 index.html         demo page; data.js is built by scripts/build_site.py
 ```
 
-## Notes
-
-- An abstention counts as not correct. The wrong-answer rate is over all questions.
-- Tests are exact McNemar with Holm correction. Bootstrap uses 10,000 resamples.
-- Each system's time is the sum of the components it uses, not end-to-end latency.
-- An AI assistant (Claude Code) helped to write the code and analysis.

@@ -1,12 +1,10 @@
-"""Hybrid retrieval: BM25 (bm25s) + dense bge-small with FAISS, fused by reciprocal rank fusion.
-Queries are built from the question text only; answer options are never used."""
+
 import os
 
-# bm25s imports jax when it is installed (as on Colab), and jax then reserves about 75% of the GPU.
-# Keeping jax on the CPU leaves the GPU to the embedding model and the LLM.
+
 os.environ["JAX_PLATFORMS"] = "cpu"
 
-import numpy as np  # noqa: E402
+import numpy as np  
 
 
 class HybridRetriever:
@@ -50,8 +48,6 @@ class HybridRetriever:
             torch.cuda.empty_cache()     # leave the GPU free for the LLM
 
     def _encode_corpus_resumable(self, texts, index_dir, tag, chunk=10000, batch_size=32):
-        """Encodes the corpus in chunks saved to disk, so a disconnect does not lose the work.
-        batch_size=32 keeps GPU memory use low."""
         part_dir = os.path.join(index_dir, f"bge_{tag}_parts")
         os.makedirs(part_dir, exist_ok=True)
         parts = []

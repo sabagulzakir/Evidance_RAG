@@ -1,8 +1,4 @@
-"""All prompts. Systems B, C and D use the SAME answer prompt, so differences between them
-come only from evidence grading, re-search and abstention."""
-
-SYSTEM = ("You are a careful assistant answering medical exam questions for a research study. "
-          "This is a research prototype, not medical advice.")
+SYSTEM = ("You are a careful assistant answering medical exam questions for a research study. ")
 
 
 def fmt_options(options):
@@ -39,7 +35,6 @@ def grade(question, options, passages):
 
 
 def rewrite(question):
-    # Options are deliberately NOT shown: retrieval must use the question only.
     return ("Rewrite the following medical question as a short search query (at most 20 words) "
             "of the key medical concepts needed to answer it. Output only the query.\n\n"
             f"Question: {question}")

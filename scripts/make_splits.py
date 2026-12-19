@@ -1,4 +1,3 @@
-"""Creates data/splits.json (fixed seed). Run once; the file is committed and then locked."""
 import json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 from erag.data import load_benchmark, make_splits

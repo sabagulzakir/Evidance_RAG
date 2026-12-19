@@ -1,8 +1,3 @@
-"""Builds data.js for the demo page (index.html) from the saved results.
-
-  python scripts/build_site.py      # needs data_raw/benchmark.json for the answer options
-Only passage ids are written, never passage text: the corpus has no declared licence.
-"""
 import json
 import os
 import re

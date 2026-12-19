@@ -1,8 +1,3 @@
-"""Shows what systems A-D did on one test question, from the saved results (no GPU needed).
-
-  python scripts/show_case.py medqa::1096        # one question
-  python scripts/show_case.py --list             # ids where C and B differ
-"""
 import json
 import os
 import sys

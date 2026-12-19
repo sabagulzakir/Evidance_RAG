@@ -1,5 +1,4 @@
-"""Turns saved traces into system outputs, metrics, CIs and paired tests.
-Nothing here calls a model: every number is computed from the saved trace files."""
+
 import json
 
 import numpy as np
@@ -129,8 +128,6 @@ def tau_grid(cfg):
 
 
 def select_tau(tune_trace, grid):
-    """Pre-registered rule: on the tuning set only, pick tau maximising
-    (#correct - #wrong)/N for system C; ties -> smallest tau (more coverage)."""
     table = []
     for tau in grid:
         outs = outcomes(tune_trace, tau)
@@ -152,7 +149,6 @@ def per_dataset(outs, trace):
 
 
 def sweep(trace, grid):
-    """Post-hoc coverage/risk sweep on the test set (descriptive only; tau was fixed on tuning)."""
     rows = []
     for tau in grid:
         outs = outcomes(trace, tau)

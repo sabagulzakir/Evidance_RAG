@@ -30,8 +30,6 @@ def load_benchmark(path):
 
 
 def make_splits(benchmark):
-    """Fixed-seed split: for each dataset, permute sorted ids; first 100 -> test,
-    the next n -> tuning. Test and tuning never overlap."""
     splits = {"seed": SEED, "test": [], "tune": []}
     for i, name in enumerate(DATASETS):
         ids = sorted(benchmark[name].keys())

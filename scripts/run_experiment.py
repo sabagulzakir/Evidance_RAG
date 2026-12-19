@@ -1,10 +1,3 @@
-"""Runs the experiment on one split and writes a resumable trace.
-
-  python scripts/run_experiment.py --split tune --work_dir /content/drive/MyDrive/EvidenceRAG
-  python scripts/run_experiment.py --split test --work_dir ...
-  python scripts/run_experiment.py --split tune --limit 10 ...    # smoke test
-
-Then selects tau on the tuning trace (select_tau.py) BEFORE the test split is run."""
 import argparse
 import json
 import os

@@ -1,4 +1,3 @@
-"""Draws the architecture diagram (Figure 1) used in the report."""
 import os
 
 import matplotlib
@@ -49,7 +48,6 @@ arrow(49, 26.4, 49, 17.6, "no (C)", C_COL, lx=-4.5)
 arrow(57.6, 13, 62.6, 13)
 arrow(71, 17.6, 71, 26.4, "yes", C_COL, lx=2.5)
 arrow(79.6, 13, 83.6, 13, "no", ABST, ly=1.6)
-# D path: from the grader's left side, down and along the bottom to the abstain box
 ax.plot([40.4, 38, 38, 91], [29, 29, 5, 5], color=D_COL, linewidth=1.2, linestyle="--")
 ax.add_patch(FancyArrowPatch((91, 5), (91, 8.4), arrowstyle="-|>", mutation_scale=10,
                              color=D_COL, linewidth=1.2))

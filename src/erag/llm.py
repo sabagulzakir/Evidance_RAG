@@ -52,9 +52,6 @@ class LLM:
         two = torch.stack([logits[self.yes_id], logits[self.no_id]])
         return float(torch.softmax(two, dim=0)[0])
 
-
-# Tried in order. Fixed before any real run (found in the CPU smoke test, where the model
-# sometimes wrote "A. <option text>" instead of "Answer: A").
 ANSWER_PATTERNS = [
     re.compile(r"Answer\s*[:\-]\s*\(?\**\s*([A-D])\b", re.IGNORECASE),
     re.compile(r"^\s*\**\(?([A-D])[\.\):]", re.MULTILINE),
@@ -68,8 +65,7 @@ def parse_answer(text, valid_letters):
         m = pat.search(text)
         if m and m.group(1).upper() in valid_letters:
             return m.group(1).upper()
-    return None  # unparseable -> counted as a wrong answer, reported separately
-
+    return None 
 
 def parse_citations(text):
     line = next((l for l in text.splitlines() if l.lower().startswith("citations")), "")

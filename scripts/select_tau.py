@@ -1,5 +1,3 @@
-"""Selects the sufficiency threshold tau on the 50 tuning questions only, then locks it.
-Refuses to overwrite an existing tau.json, so tau cannot be changed after seeing test results."""
 import argparse
 import json
 import os

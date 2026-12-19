@@ -1,10 +1,3 @@
-"""Runs the whole experiment on a Colab T4 from this PC, using Google's official Colab CLI.
-
-  .venv_colab\\Scripts\\python scripts\\run_on_colab.py            # every step
-  .venv_colab\\Scripts\\python scripts\\run_on_colab.py --until smoke
-
-Results are copied to results/ every few minutes. If the runtime is lost, run the same command
-again: saved results are uploaded to the new runtime and finished questions are skipped."""
 import argparse
 import json
 import os

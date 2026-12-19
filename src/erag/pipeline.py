@@ -1,12 +1,3 @@
-"""Runs every component for one question and saves a full trace (one JSON line per question).
-
-For each question we compute ALL components once:
-  closed-book answer (A); retrieval round 1; grade round 1; answer round 1 (= B);
-  query rewrite; retrieval round 2; grade round 2; answer round 2.
-Systems A-D are then deterministic functions of this trace (see analysis.apply_policies).
-Computing a component that a system would skip never changes that system's output, and each
-system's time is the sum of ONLY the components it actually uses. Greedy decoding means the
-answer for identical inputs is identical, so B's round-1 answer is the same call C and D make."""
 import json
 import os
 import time
@@ -32,7 +23,7 @@ def run_question(item, llm, retriever, cfg):
                                            cfg.max_new_tokens_answer)
     rec["A"] = {"raw": a_txt, "pred": parse_answer(a_txt, letters), "prompt_tokens": a_len}
 
-    # Round 1: question-only retrieval
+
     def retrieve(query):
         lists = retriever.ranked_lists(query)
         return lists, retriever.fuse(lists, cfg.k)
@@ -45,7 +36,7 @@ def run_question(item, llm, retriever, cfg):
                      "raw": b_txt, "pred": parse_answer(b_txt, letters),
                      "citations": parse_citations(b_txt), "prompt_tokens": b_len}
 
-    # Round 2: rewrite (question only), retrieve again, fuse with round-1 lists
+
     (rw, _), t["rewrite"] = _timed(llm.generate, S, prompts.rewrite(q), cfg.max_new_tokens_rewrite)
     rw = rw.splitlines()[0].strip().strip('"') if rw.strip() else q
 
@@ -75,12 +66,11 @@ def done_uids(path):
                 try:
                     out.add(json.loads(line)["uid"])
                 except json.JSONDecodeError:
-                    pass  # a half-written last line from a disconnect is ignored and redone
+                    pass  
     return out
 
 
 def repair_trace(path):
-    """Drops a half-written line left by a disconnect, so the next record starts cleanly."""
     if not os.path.exists(path):
         return
     with open(path, encoding="utf-8", errors="replace") as f:
@@ -99,12 +89,10 @@ def repair_trace(path):
 
 
 def run_split(items, llm, retriever, cfg, out_path, limit=None, log_every=1):
-    """Appends one line per finished question and fsyncs, so a disconnect loses at most the
-    question in progress. Re-running skips finished questions."""
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     repair_trace(out_path)
     finished = done_uids(out_path)
-    if limit is not None:          # e.g. limit=10 -> only the first 10 questions of the split
+    if limit is not None:         
         items = items[:limit]
     todo = [it for it in items if it["uid"] not in finished]
     print(f"{len(finished)} done, {len(todo)} to run -> {out_path}")
