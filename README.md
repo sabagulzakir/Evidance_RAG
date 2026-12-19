@@ -2,7 +2,7 @@
 
 > **Research prototype, not medical advice.** Do not use the outputs for diagnosis or treatment.
 
-**[Open the demo page](https://sabagulzakir.github.io/Evidance_RAG/)** to browse all 300 test questions (saved results, not a live model).
+**[Open the demo page](https://evidence-checked-rag.vercel.app)** to browse all 300 test questions (saved results, not a live model).
 
 Does it help if a RAG system checks its evidence before it answers? This project compares four question-answering systems on 300 medical exam questions, using one small open model.
 
