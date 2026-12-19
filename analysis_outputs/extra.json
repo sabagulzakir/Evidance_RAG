@@ -1,0 +1,45 @@
+{
+ "tau": 0.9,
+ "grader_auroc_round1": 0.713705371651423,
+ "grader_auroc_round2": 0.6808133971291866,
+ "grader_auroc_round1_vs_closed_book_correct": 0.6288073216793376,
+ "grader_auroc_round1_ci95": [
+  0.6556256904624566,
+  0.7720983329996662
+ ],
+ "C": {
+  "answered": 76,
+  "correct": 65,
+  "wrong": 11,
+  "A_correct_on_same": 63,
+  "B_correct_on_same": 63,
+  "A_acc_on_abstained": 0.5803571428571429,
+  "B_acc_on_abstained": 0.5267857142857143,
+  "B_correct_but_abstained": 118,
+  "random_abstention_wrong_rate": 0.10040633333333333,
+  "p_random_le_observed": 0.0
+ },
+ "D": {
+  "answered": 50,
+  "correct": 45,
+  "wrong": 5,
+  "A_correct_on_same": 42,
+  "B_correct_on_same": 45,
+  "A_acc_on_abstained": 0.604,
+  "B_acc_on_abstained": 0.544,
+  "B_correct_but_abstained": 136,
+  "random_abstention_wrong_rate": 0.06604333333333333,
+  "p_random_le_observed": 0.0
+ },
+ "re_search": {
+  "triggered": 250,
+  "then_answered": 26,
+  "then_correct": 20,
+  "median_p1": 0.0004916678444715217,
+  "share_p1_below_0.05": 0.69
+ },
+ "retrieval_vs_closed_book": {
+  "A_right_B_wrong": 37,
+  "A_wrong_B_right": 25
+ }
+}

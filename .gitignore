@@ -1,0 +1,13 @@
+.venv/
+.venv_colab/
+data_raw/
+index/
+logs/
+__pycache__/
+*.pyc
+*.zip
+# May contain textbook passages or labelling keys
+analysis_outputs/*.xlsx
+analysis_outputs/*KEY*
+analysis_outputs/_options.json
+analysis_outputs/failure_candidates.json

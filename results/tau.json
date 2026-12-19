@@ -1,0 +1,197 @@
+{
+ "tau": 0.9,
+ "rule": "argmax over grid of (#correct - #wrong)/N for system C on the tuning set; ties -> smallest tau",
+ "n_tune": 50,
+ "grid": [
+  {
+   "tau": 0.05,
+   "score": 0.18000000000000002,
+   "accuracy_all": 0.34,
+   "coverage": 0.5,
+   "accuracy_answered": 0.68,
+   "wrong_rate": 0.16,
+   "abstention_rate": 0.5,
+   "time_per_q_s": 5.830011544199943
+  },
+  {
+   "tau": 0.1,
+   "score": 0.2,
+   "accuracy_all": 0.32,
+   "coverage": 0.44,
+   "accuracy_answered": 0.7272727272727273,
+   "wrong_rate": 0.12,
+   "abstention_rate": 0.56,
+   "time_per_q_s": 5.6184635293799285
+  },
+  {
+   "tau": 0.15,
+   "score": 0.2,
+   "accuracy_all": 0.32,
+   "coverage": 0.44,
+   "accuracy_answered": 0.7272727272727273,
+   "wrong_rate": 0.12,
+   "abstention_rate": 0.56,
+   "time_per_q_s": 5.6184635293799285
+  },
+  {
+   "tau": 0.2,
+   "score": 0.18,
+   "accuracy_all": 0.3,
+   "coverage": 0.42,
+   "accuracy_answered": 0.7142857142857143,
+   "wrong_rate": 0.12,
+   "abstention_rate": 0.58,
+   "time_per_q_s": 5.52821702207993
+  },
+  {
+   "tau": 0.25,
+   "score": 0.18,
+   "accuracy_all": 0.3,
+   "coverage": 0.42,
+   "accuracy_answered": 0.7142857142857143,
+   "wrong_rate": 0.12,
+   "abstention_rate": 0.58,
+   "time_per_q_s": 5.52821702207993
+  },
+  {
+   "tau": 0.3,
+   "score": 0.18,
+   "accuracy_all": 0.3,
+   "coverage": 0.42,
+   "accuracy_answered": 0.7142857142857143,
+   "wrong_rate": 0.12,
+   "abstention_rate": 0.58,
+   "time_per_q_s": 5.52821702207993
+  },
+  {
+   "tau": 0.35,
+   "score": 0.19999999999999998,
+   "accuracy_all": 0.3,
+   "coverage": 0.4,
+   "accuracy_answered": 0.75,
+   "wrong_rate": 0.1,
+   "abstention_rate": 0.6,
+   "time_per_q_s": 5.434001404079932
+  },
+  {
+   "tau": 0.4,
+   "score": 0.2,
+   "accuracy_all": 0.28,
+   "coverage": 0.36,
+   "accuracy_answered": 0.7777777777777778,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.64,
+   "time_per_q_s": 5.308439889879923
+  },
+  {
+   "tau": 0.45,
+   "score": 0.2,
+   "accuracy_all": 0.28,
+   "coverage": 0.36,
+   "accuracy_answered": 0.7777777777777778,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.64,
+   "time_per_q_s": 5.356020102999932
+  },
+  {
+   "tau": 0.5,
+   "score": 0.2,
+   "accuracy_all": 0.28,
+   "coverage": 0.36,
+   "accuracy_answered": 0.7777777777777778,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.64,
+   "time_per_q_s": 5.356020102999932
+  },
+  {
+   "tau": 0.55,
+   "score": 0.2,
+   "accuracy_all": 0.28,
+   "coverage": 0.36,
+   "accuracy_answered": 0.7777777777777778,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.64,
+   "time_per_q_s": 5.356020102999932
+  },
+  {
+   "tau": 0.6,
+   "score": 0.2,
+   "accuracy_all": 0.28,
+   "coverage": 0.36,
+   "accuracy_answered": 0.7777777777777778,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.64,
+   "time_per_q_s": 5.356020102999932
+  },
+  {
+   "tau": 0.65,
+   "score": 0.18,
+   "accuracy_all": 0.26,
+   "coverage": 0.34,
+   "accuracy_answered": 0.7647058823529411,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.66,
+   "time_per_q_s": 5.336079680279941
+  },
+  {
+   "tau": 0.7,
+   "score": 0.18,
+   "accuracy_all": 0.26,
+   "coverage": 0.34,
+   "accuracy_answered": 0.7647058823529411,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.66,
+   "time_per_q_s": 5.336079680279941
+  },
+  {
+   "tau": 0.75,
+   "score": 0.15999999999999998,
+   "accuracy_all": 0.24,
+   "coverage": 0.32,
+   "accuracy_answered": 0.75,
+   "wrong_rate": 0.08,
+   "abstention_rate": 0.68,
+   "time_per_q_s": 5.269979172799944
+  },
+  {
+   "tau": 0.8,
+   "score": 0.2,
+   "accuracy_all": 0.26,
+   "coverage": 0.32,
+   "accuracy_answered": 0.8125,
+   "wrong_rate": 0.06,
+   "abstention_rate": 0.68,
+   "time_per_q_s": 5.330530542599945
+  },
+  {
+   "tau": 0.85,
+   "score": 0.2,
+   "accuracy_all": 0.26,
+   "coverage": 0.32,
+   "accuracy_answered": 0.8125,
+   "wrong_rate": 0.06,
+   "abstention_rate": 0.68,
+   "time_per_q_s": 5.330530542599945
+  },
+  {
+   "tau": 0.9,
+   "score": 0.26,
+   "accuracy_all": 0.28,
+   "coverage": 0.3,
+   "accuracy_answered": 0.9333333333333333,
+   "wrong_rate": 0.02,
+   "abstention_rate": 0.7,
+   "time_per_q_s": 5.267174508659927
+  },
+  {
+   "tau": 0.95,
+   "score": 0.24000000000000002,
+   "accuracy_all": 0.26,
+   "coverage": 0.28,
+   "accuracy_answered": 0.9285714285714286,
+   "wrong_rate": 0.02,
+   "abstention_rate": 0.72,
+   "time_per_q_s": 5.187084786199921
+  }
+ ]
+}

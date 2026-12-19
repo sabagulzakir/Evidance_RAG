@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence-Checked RAG for Medical Question Answering</title>
+<meta name="description" content="Saved results of four question-answering systems on 300 medical exam questions. Research prototype, not medical advice.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%231f66c1'/></svg>">
+<style>
+:root{--bg:#fbfbf9;--panel:#fff;--ink:#17212b;--ink2:#56616d;--line:#dde1e5;--ok:#1f66c1;--bad:#d2452d;--no:#98a2ad;--accent:#1f66c1;--soft:#eef3f9;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#12171d;--panel:#1a2129;--ink:#e8ecf0;--ink2:#a3aeb9;--line:#303a45;--ok:#62a0ee;--bad:#f0775f;--no:#78838f;--accent:#7db1f2;--soft:#212c38;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+main,header,footer{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding-top:44px}
+h1{font-size:clamp(1.8rem,4.6vw,2.8rem);line-height:1.14;margin:0 0 14px;letter-spacing:-.02em;max-width:21ch;text-wrap:balance}
+h2{font-size:1.4rem;margin:56px 0 8px;letter-spacing:-.01em}
+h3{font-size:1.02rem;margin:0}
+p{max-width:68ch;margin:0 0 14px}
+a{color:var(--accent)}
+.notice{border-left:4px solid var(--bad);padding:6px 14px;margin:18px 0;max-width:68ch}
+.sub{color:var(--ink2)}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 18px;font-size:.94rem}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.dot{width:13px;height:13px;border-radius:50%;flex:none;border:2px solid transparent}
+.correct{background:var(--ok);border-color:var(--ok)}
+.wrong{background:var(--bad);border-color:var(--bad);border-radius:2px}
+.abstain{background:transparent;border-color:var(--no)}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 34px}
+.sys p{font-size:.94rem;margin:2px 0 8px}
+.dots{display:grid;grid-template-columns:repeat(30,1fr);gap:3px}
+.dots button{appearance:none;padding:0;width:100%;aspect-ratio:1;cursor:pointer;border-width:2px;border-style:solid}
+.dots button.correct,.dots button.abstain{border-radius:50%}
+.dots button:hover,.dots button.on{outline:2px solid var(--ink);outline-offset:1px}
+.tot{font-variant-numeric:tabular-nums;font-size:.94rem;margin-top:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums;font-size:.95rem}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{color:var(--ink2);font-weight:600;vertical-align:bottom}
+td small{color:var(--ink2);display:block;font-size:.82rem}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:14px 0}
+label{font-size:.88rem;color:var(--ink2);display:grid;gap:3px}
+select,.btn{font:inherit;font-size:.95rem;min-height:42px;padding:7px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);max-width:100%}
+.btn{cursor:pointer}.btn:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.case{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;scroll-margin-top:12px}
+.case .q{white-space:pre-line;overflow-wrap:anywhere;max-width:75ch}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--ink2);font-size:.88rem;margin-bottom:10px;overflow-wrap:anywhere}
+ol.opt{list-style:none;padding:0;margin:0 0 20px;max-width:75ch}
+ol.opt li{padding:5px 10px;border-left:3px solid transparent}
+ol.opt li.gold{border-color:var(--ok);background:var(--soft);font-weight:600}
+.ans{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.ans>div{border-top:3px solid var(--line);padding-top:8px}
+.ans .v{display:flex;gap:8px;align-items:center;font-weight:600;margin-top:4px}
+.ans small{color:var(--ink2);display:block;margin-top:4px;overflow-wrap:anywhere}
+.step{border-top:1px solid var(--line);padding:14px 0}
+.step p{margin:4px 0}
+.meter{position:relative;height:12px;background:var(--soft);border:1px solid var(--line);border-radius:3px;max-width:420px;margin:10px 0 6px}
+.meter i{display:block;height:100%;background:var(--ink2);border-radius:2px}
+.meter b{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--bad)}
+.ids{font-size:.86rem;color:var(--ink2);overflow-wrap:anywhere}
+figure{margin:18px 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto}
+figure img{display:block;width:100%;min-width:680px;height:auto}
+li{margin-bottom:6px;max-width:68ch}
+footer{padding-top:30px;padding-bottom:50px;color:var(--ink2);font-size:.92rem}
+@media (max-width:760px){.grid4{grid-template-columns:1fr}.ans{grid-template-columns:1fr 1fr}.case{padding:16px}.dots{grid-template-columns:repeat(25,1fr)}.bar label{flex:1 1 100%}.bar select{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<h1>Should a medical AI answer when its evidence is weak?</h1>
+<p>We compared four systems on 300 medical exam questions. When the system checked its evidence first, wrong answers fell from 39.7% to 3.7%. The price was high: it answered only 25.3% of the questions.</p>
+<p class="notice"><strong>Research prototype, not medical advice.</strong> This page shows saved results from a finished experiment. It does not run a live model and cannot answer new questions.</p>
+</header>
+<main>
+<section aria-labelledby="h-dots">
+<h2 id="h-dots">Every question, every system</h2>
+<p>Each mark is one question, in the same position for all four systems. Select a mark to see what happened.</p>
+<div class="key"><span><i class="dot correct"></i>Correct</span><span><i class="dot wrong"></i>Wrong</span><span><i class="dot abstain"></i>Did not answer</span></div>
+<div class="grid4" id="dots"></div>
+</section>
+
+<section aria-labelledby="h-case">
+<h2 id="h-case">Look at one question</h2>
+<div class="bar">
+<label>Show<select id="f"></select></label>
+<label>Dataset<select id="d"><option value="">All datasets</option><option value="medqa">MedQA</option><option value="medmcqa">MedMCQA</option><option value="mmlu">MMLU (medical)</option></select></label>
+<button class="btn" id="prev">Previous</button><button class="btn" id="next">Next</button><span class="sub" id="pos" aria-live="polite"></span>
+</div>
+<article class="case" id="case" tabindex="-1"></article>
+</section>
+
+<section aria-labelledby="h-res">
+<h2 id="h-res">Results</h2>
+<p class="sub">Percentages of 300 questions, with 95% bootstrap confidence intervals. Time is the mean per question on a Colab T4 GPU.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Results table"><table><thead><tr><th>System</th><th>Correct, all questions</th><th>Answered</th><th>Correct when answered</th><th>Wrong answers</th><th>Time (s)</th></tr></thead><tbody id="tb"></tbody></table></div>
+<h3 style="margin-top:24px">What this means</h3>
+<ul>
+<li><strong>Checking evidence prevents wrong answers, mostly by staying silent.</strong> On the 76 questions system C answered, it was right 65 times. Simple RAG was right 63 times on the same questions.</li>
+<li><strong>Silence has a cost.</strong> System C withheld an answer on 118 questions that simple RAG got right.</li>
+<li><strong>Simple RAG was not better than the model alone.</strong> The 4.0-point difference is not statistically significant.</li>
+<li><strong>Searching again helped a little.</strong> It added 26 answers, 20 of them correct, and roughly doubled the time compared with system D.</li>
+</ul>
+</section>
+
+<section aria-labelledby="h-how">
+<h2 id="h-how">How it works</h2>
+<p>All systems use Qwen2.5-7B-Instruct. Retrieval combines BM25 and BGE embeddings over medical textbooks and uses the question only, never the answer options. The model then scores whether the five passages are sufficient. The threshold, 0.90, was fixed on 50 separate questions.</p>
+<figure><img src="docs/fig_architecture.png" width="1978" height="823" alt="Flow of system C: retrieve, grade the evidence, answer if sufficient, otherwise rewrite the query and search once more, then answer or say insufficient evidence. System D abstains without the second search." loading="lazy"></figure>
+<p>Grading retrieved evidence is not a new idea. <a href="https://arxiv.org/abs/2401.15884">CRAG</a> and <a href="https://arxiv.org/abs/2310.11511">Self-RAG</a> came first. This project is a controlled comparison and an error analysis.</p>
+</section>
+
+<section aria-labelledby="h-lim">
+<h2 id="h-lim">Limits</h2>
+<ul>
+<li>One small model, one textbook collection and multiple-choice questions only.</li>
+<li>The same model grades the evidence and writes the answer, so both steps share blind spots.</li>
+<li>The threshold was chosen on only 50 questions.</li>
+<li>Passage text is not shown here because the textbook dataset declares no licence.</li>
+</ul>
+</section>
+</main>
+<footer><p>Code, raw results and references: <a href="https://github.com/sabagulzakir/Evidance_RAG">github.com/sabagulzakir/Evidance_RAG</a>. Questions come from the <a href="https://github.com/Teddy-XiongGZ/MIRAGE">MIRAGE benchmark</a> (MedQA, MedMCQA, MMLU).</p></footer>
+<script src="data.js"></script>
+<script>
+(function(){
+const E=window.ERAG,R=E.rows,$=i=>document.getElementById(i);
+const N={A:"Model alone",B:"Simple RAG",C:"Evidence-checked RAG",D:"C without second search"};
+const T={A:"Answers from its own knowledge.",B:"Reads five passages, then always answers.",C:"Checks the passages, searches again if needed, or declines.",D:"Checks the passages once, or declines."};
+const W={correct:"Correct",wrong:"Wrong",abstain:"Did not answer"};
+const DS={medqa:"MedQA",medmcqa:"MedMCQA",mmlu:"MMLU (medical)"};
+function h(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const F=[["All questions",()=>true],
+["C right after searching again",r=>r.s.C==="correct"&&r.r1.p<E.tau],
+["C right, simple RAG wrong",r=>r.s.C==="correct"&&r.s.B==="wrong"],
+["C declined, simple RAG was right",r=>r.s.C==="abstain"&&r.s.B==="correct"],
+["C declined, simple RAG was wrong",r=>r.s.C==="abstain"&&r.s.B==="wrong"],
+["C wrong",r=>r.s.C==="wrong"],
+["Retrieval broke a right answer",r=>r.s.A==="correct"&&r.s.B==="wrong"]];
+F.forEach((f,i)=>{const o=h("option",null,f[0]+" ("+R.filter(f[1]).length+")");o.value=i;$("f").append(o)});
+const marks={};
+for(const s of "ABCD"){
+ const b=h("div","sys");b.append(h("h3",null,s+". "+N[s]),h("p","sub",T[s]));
+ const g=h("div","dots");marks[s]=[];
+ R.forEach((r,i)=>{const m=h("button",r.s[s]);m.type="button";m.tabIndex=i?-1:0;m.setAttribute("aria-label",s+", question "+(i+1)+": "+W[r.s[s]]);m.onclick=()=>pick(i,true);g.append(m);marks[s].push(m)});
+ g.addEventListener("keydown",e=>{const L=marks[s],i=L.indexOf(document.activeElement);const cols=getComputedStyle(g).gridTemplateColumns.split(" ").length;const d={ArrowRight:1,ArrowLeft:-1,ArrowDown:cols,ArrowUp:-cols}[e.key];if(!d||i<0||!L[i+d])return;e.preventDefault();L[i].tabIndex=-1;L[i+d].tabIndex=0;L[i+d].focus()});
+ const c=k=>R.filter(r=>r.s[s]===k).length;
+ b.append(g,h("p","tot",c("correct")+" correct, "+c("wrong")+" wrong, "+c("abstain")+" not answered"));$("dots").append(b)}
+const pc=v=>(100*v).toFixed(1);
+for(const s of "ABCD"){const m=E.metrics[s],tr=h("tr");tr.append(h("td",null,s+". "+N[s]));
+ for(const k of ["accuracy_all","coverage","accuracy_answered","wrong_rate"]){const td=h("td",null,pc(m[k].value)+"%");const[a,b]=m[k].ci95;if(a!==b)td.append(h("small",null,pc(a)+" to "+pc(b)));tr.append(td)}
+ tr.append(h("td",null,m.time_per_q_s.value.toFixed(2)));$("tb").append(tr)}
+let cur=0,list=[];
+function filter(){const f=F[$("f").value][1],d=$("d").value;list=R.map((r,i)=>i).filter(i=>f(R[i])&&(!d||R[i].ds===d))}
+function verdict(r,s){const d=h("div");d.append(h("h3",null,s+". "+N[s]));const v=h("div","v");v.append(h("i","dot "+r.s[s]),document.createTextNode((r.a[s]?r.a[s]+": ":"")+W[r.s[s]]));d.append(v);
+ const why=s==="A"?r.whyA:s==="B"?r.r1.why:r.s[s]==="abstain"?"Insufficient evidence":(s==="C"&&r.r1.p<E.tau?r.r2:r.r1).why;if(why)d.append(h("small",null,why));return d}
+function step(t,x,q){const d=h("div","step");d.append(h("h3",null,t));if(q)d.append(h("p",null,"New search query: “"+q+"”"));
+ const ok=x.p>=E.tau,m=h("div","meter"),i=h("i"),b=h("b");i.style.width=100*x.p+"%";b.style.left=100*E.tau+"%";m.append(i,b);m.setAttribute("role","img");m.setAttribute("aria-label","Evidence score "+x.p.toFixed(3)+", threshold "+E.tau.toFixed(2));
+ d.append(m,h("p",null,"Evidence score "+x.p.toFixed(3)+", needs "+E.tau.toFixed(2)+": "+(ok?"sufficient, so it answers.":"not sufficient.")),h("p","ids","Passages found: "+x.docs.join(", ")));return d}
+function show(){const r=R[cur],c=$("case");c.textContent="";
+ for(const s of "ABCD")marks[s].forEach((m,i)=>m.classList.toggle("on",i===cur));
+ const me=h("div","meta");me.append(h("span",null,"Question "+(cur+1)+" of 300"),h("span",null,DS[r.ds]),h("span",null,r.id));
+ const ol=h("ol","opt");for(const k in r.opt){const li=h("li",k===r.gold?"gold":"",k+". "+r.opt[k]+(k===r.gold?" (correct answer)":""));ol.append(li)}
+ const an=h("div","ans");for(const s of "ABCD")an.append(verdict(r,s));
+ c.append(me,h("p","q",r.q),ol,an,h("h3",null,"How system C decided"),step("First search",r.r1));
+ if(r.r1.p<E.tau){c.append(step("Second search",r.r2,r.r2.q));if(r.r2.p<E.tau)c.append(h("p",null,"Still not sufficient, so system C said “insufficient evidence”."))}
+ const p=list.indexOf(cur);$("pos").textContent=list.length?(p<0?list.length+" questions match":(p+1)+" of "+list.length):"No questions match";
+ $("prev").disabled=$("next").disabled=!list.length}
+function pick(i,go){cur=i;if(list.indexOf(i)<0){$("f").value=0;$("d").value="";filter()}show();history.replaceState(null,"","#"+encodeURIComponent(R[i].id));if(go){$("case").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});$("case").focus({preventScroll:true})}}
+function move(d){const p=list.indexOf(cur);pick(list[(p+d+list.length)%list.length])}
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);
+$("f").onchange=$("d").onchange=()=>{filter();list.length?pick(list[0]):show()};
+let start="medqa::0455";try{start=decodeURIComponent(location.hash.slice(1))||start}catch(e){}
+$("f").value=0;filter();const k=R.findIndex(r=>r.id===start);cur=k<0?0:k;show();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# GPU run (Google Colab T4). torch comes preinstalled on Colab.
+torch>=2.3
+transformers>=4.46
+accelerate>=0.34
+bitsandbytes>=0.45
+sentence-transformers>=3.0
+bm25s>=0.2.6
+PyStemmer>=2.2
+faiss-cpu>=1.8
+numpy>=1.26
+pandas>=2.1
+pyarrow>=15
+scipy>=1.11
+# analysis / figures / sheet
+matplotlib>=3.8
+openpyxl>=3.1
+nbformat>=5.9
+python-docx>=1.1
+Pillow>=10

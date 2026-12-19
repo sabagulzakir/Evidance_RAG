@@ -1,0 +1,17 @@
+Z. Ji et al. Survey of hallucination in natural language generation. ACM Computing Surveys, 2022. arXiv:2202.03629.
+P. Lewis et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. NeurIPS, 2020. arXiv:2005.11401.
+S.-Q. Yan, J.-C. Gu, Y. Zhu, Z.-H. Ling. Corrective retrieval augmented generation. 2024. arXiv:2401.15884.
+A. Asai, Z. Wu, Y. Wang, A. Sil, H. Hajishirzi. Self-RAG: Learning to retrieve, generate, and critique through self-reflection. 2023. arXiv:2310.11511.
+Y. Gao et al. Retrieval-augmented generation for large language models: A survey. 2023. arXiv:2312.10997.
+G. Xiong, Q. Jin, Z. Lu, A. Zhang. Benchmarking retrieval-augmented generation for medicine. Findings of ACL, pp. 6233–6251, 2024. doi:10.18653/v1/2024.findings-acl.372.
+Z. Jiang et al. Active retrieval augmented generation. EMNLP, 2023. arXiv:2305.06983.
+B. Wen et al. Know your limits: A survey of abstention in large language models. TACL. arXiv:2407.18418.
+S. Robertson, H. Zaragoza. The probabilistic relevance framework: BM25 and beyond. Foundations and Trends in Information Retrieval, 4(1–2):1–174, 2009. doi:10.1561/1500000019.
+S. Xiao et al. C-Pack: Packed resources for general Chinese embeddings. SIGIR, 2024. arXiv:2309.07597.
+M. Douze et al. The Faiss library. 2024. arXiv:2401.08281.
+G. V. Cormack, C. L. A. Clarke, S. Büttcher. Reciprocal rank fusion outperforms Condorcet and individual rank learning methods. SIGIR, 2009. doi:10.1145/1571941.1572114.
+D. Jin et al. What disease does this patient have? A large-scale open domain question answering dataset from medical exams. 2020. arXiv:2009.13081.
+A. Pal, L. K. Umapathi, M. Sankarasubbu. MedMCQA: A large-scale multi-subject multi-choice dataset for medical domain question answering. CHIL, 2022. arXiv:2203.14371.
+D. Hendrycks et al. Measuring massive multitask language understanding. ICLR, 2021. arXiv:2009.03300.
+Qwen Team. Qwen2.5 technical report. 2024. arXiv:2412.15115.
+T. Dettmers et al. QLoRA: Efficient finetuning of quantized LLMs. 2023. arXiv:2305.14314.

@@ -1,0 +1,1407 @@
+{
+ "seed": 42,
+ "test": [
+  {
+   "dataset": "medqa",
+   "qid": "0331"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1189"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0918"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1238"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0130"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0237"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0030"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1096"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0827"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0082"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0231"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1016"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0653"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0111"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0479"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1094"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0045"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0185"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0379"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0495"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0736"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0676"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0232"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0932"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0634"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1250"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0047"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0306"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0876"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0060"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0150"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1223"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0582"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0463"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1066"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0674"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0455"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1079"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1067"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0701"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0187"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0142"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0776"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0179"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0772"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1199"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0171"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0134"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0129"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1141"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0083"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0771"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1229"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1070"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0222"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1226"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0233"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1017"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0639"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0350"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0472"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1170"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0116"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0448"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0573"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0434"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0127"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0480"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0773"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0143"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0080"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0925"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0913"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0020"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0942"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0289"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0429"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0356"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0309"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0997"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0883"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1148"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0599"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0123"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0711"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0914"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1005"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1083"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1072"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1036"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0077"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0447"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0322"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0354"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0241"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0608"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1098"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0548"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0043"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0958"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "1482f619-ffc5-4773-b48e-995421bcab06"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "655d0a62-bfc2-4ee9-a4c3-a40013303b4a"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "5603de35-adb1-4612-a9ea-1e719e1aa879"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "5c99553b-a9ad-4919-add4-93a6487f139c"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "f61e8ed7-4156-466d-a4eb-57ae2dedb0c8"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "3e76b92d-f48f-4a2f-98ed-d97420a71e53"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "5f653449-2396-4d96-83e8-f4d2d3cb43be"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c1de4352-f68b-4953-a451-778c7f8b88b0"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "99ddbf1f-f8dc-4863-a277-5a9b2fbf06d3"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "04f192d7-760b-468b-a895-658b0efeb566"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c0bb09db-0721-44e8-85a9-9adefcf98f25"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "b478535e-7c19-45f4-9041-357628a77e73"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "7be32b1f-e535-4f51-95e1-2dc3d223d9bc"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "7b2e3490-4efc-45bd-850e-0435ebb15bc5"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "d8a98adf-739e-4e14-9236-e3bb4f0cd91e"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "b973cb7b-da19-43d1-a05c-7fa5ec994cdc"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "377255a6-55d3-4204-a2f9-2105ecebb529"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "55e1814e-a9eb-4cd7-8dbe-a1a994748b75"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "8340cc71-4a15-4134-b582-fed084765cf0"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "f4adbaa0-775b-4ef4-89e6-5f8b8290d6d9"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "11f53f52-cd39-41ca-a38b-d2c2941186f9"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "eed5fad1-cadf-4372-b81e-1cbd51b198ac"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "59803c06-dfe8-48b6-b2de-7f032e738213"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "8ad9acc0-4de3-4d82-86a4-7d8ccfdb8c68"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "415631ce-90ea-4872-a5cf-3fe2c83e3b4d"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ddbbe993-0717-40b7-8f55-a75d4de40a81"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "681b886d-1d27-41d3-8fa5-6d9fb4b0c4c5"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "496c34b0-7534-49f2-bf23-d72965013777"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "78229bbb-46c9-4a15-9773-055a1d9a168b"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "2a74f19e-1c3b-4318-ba5b-0812f80d895e"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "afd502ff-b700-4ecf-acec-f849331dd1ed"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "d9c876f6-673e-4ef8-8b2b-ec8a5d6c9d63"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "843fbff6-5d05-4f02-b7b2-9616a3d1b1f1"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "44849fd1-7c11-4756-805f-48d34ee2cd05"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c348e60a-061c-4b3d-9192-f54aebed9f8c"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ec39111c-8207-4aed-8e4c-e81e104c3f79"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "1ffbf5bf-f16b-4263-b979-73eccca481db"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "0ae79405-095f-47c3-8fa6-e61495e66324"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "2ef6a0de-c83f-461e-93c9-88f38320bf5e"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "9aaf675f-b867-4cd9-ad9c-ee2dabb0a535"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "5cfbf418-71b5-46c6-bc7a-d15cfee99283"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "b4bc58aa-2cda-4903-9111-bb1517f8513b"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e96fadd5-fac8-4cde-9957-d69ed40b3364"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "84d89a4f-db04-402d-88ab-ca39f6eee8bd"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "39d7873b-873e-45e3-8377-f6145692b8e5"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "031bf440-dc4a-4278-8ab5-1237ab831337"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "66af4905-caef-487f-8c22-6f6b94e002f2"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "685afed9-5dfa-4383-9001-50148cf6cb99"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "83b776f2-ae9a-42ec-8262-931b29af2d9f"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c86f02db-18ea-4ef1-a03a-1bee6d661c7b"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "582761e9-2e70-4d1e-91d8-c97da4737e47"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c0bb2d77-4a90-410c-a7c3-2398f59e3b81"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "b8647a35-334f-4fda-a718-cd7f59d90d8d"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e2ae0a47-f237-4f8f-9dff-5395798420e1"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "80eccba1-1f33-4548-90bc-885cf7d98961"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "f453239e-7a50-4fcc-a6c3-a30bab8a7bbc"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "60000767-457b-4528-8918-b4da0bc900e4"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "8919343b-cb06-4265-8e82-209b335117b3"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "21ee7c81-f9b4-444a-a545-3f9d2b2d4fea"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "514f2979-8893-455e-9b88-5979370081c4"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "276c90f1-588a-4be0-a288-352e63ebf824"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "362c70ed-9bc0-4266-8462-4c8302d7ef52"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c4caf8e5-f647-49b9-8e91-b5f18d3c24e5"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "0778d314-486a-4af0-b2bd-cab83e7e2166"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e665f692-489d-449b-b692-dbbf55dd018e"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "35b7ba5c-3e71-46c8-9df4-ed3b2a17f3b9"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "2e0115a1-4971-407d-b5a1-ec1a70e6e066"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "3c0e960b-7757-45aa-a7e9-98c238eed3e7"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "3093a760-fb59-4adb-acf4-736f5aed7e02"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "fe1e99cd-7e44-4118-b421-5944a39e5ae5"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "dde225f7-adf4-41e8-afe5-f12ab7801578"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "8a65ba68-f96b-4a62-956f-331b8cb60807"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "164a4811-8e5b-48ed-b13e-798f2ca0d513"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "a86db080-2d2a-4eb2-abb0-11de110167f8"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "d1872344-cb7a-4782-820e-6ea25a23ac9a"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "559675a7-0767-47f2-bd6e-fc2279032447"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "191548fb-ba97-4ff9-9c4f-681747cff0c1"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "4282ea27-91a4-4cd7-9781-2958d3986552"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "02e841ba-5ecf-4f3b-974e-e1a077bcae5a"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e55a3e73-a1dc-4355-90f1-34d9f717a6ee"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "8d2e7fe2-3354-44c2-8cdf-55ff23caaebb"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "6112d78f-1ba7-4d0b-9a6b-2296fc8a4a04"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ae5183a1-f2a6-4071-8cab-611ccc927599"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "51397f99-9a45-4e34-af9c-eab16fc300be"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "3f14a758-0e86-43ba-a517-ce29c38b6dbf"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "5c97e587-2436-40b2-9f70-6f08a903d543"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "faca646b-50ec-405f-ab5a-db965ea8a6c6"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "040be818-df88-4fad-959a-96d3cc4ee9f1"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "769b87a2-ecb8-4508-82d5-4fde94fa7f60"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "9eb1442f-0fb3-4f6b-adaa-41bc417180bb"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "be215652-7a51-4c13-89f7-c5e747c322c7"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e14c42e1-754e-40a6-9b50-5d27b40e5a7d"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e2f9aeea-209b-421d-b69a-30930176b3cb"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "11efa366-1d2d-48a8-a247-a362a0447140"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "abbc3eaf-dde4-426e-9222-6bbd6522888f"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "081f057e-a610-4985-89dd-309cf04cbe5c"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "a7a74ef5-0ff4-474c-b160-bd1c4fa24434"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ca2561d2-80a5-439b-949c-98d7c9dfb448"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ea74c4e3-b77c-4f4b-93f5-446329dca730"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "22ab08db-3408-4b27-8a6c-3da3985f71b9"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-238"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-170"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-114"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-034"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-177"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-146"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-123"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-116"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-119"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-067"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-050"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-115"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-048"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-046"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-141"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-211"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-249"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-197"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-096"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-029"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-142"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-091"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-027"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-181"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-030"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-018"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-270"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-014"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-025"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-158"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-016"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-129"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-041"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-057"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-173"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-055"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-136"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-044"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-070"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-266"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-137"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-096"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-154"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-128"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-169"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-140"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-106"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-001"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-271"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-124"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-086"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-081"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-013"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-061"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-072"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-039"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-196"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-081"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-013"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-020"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-056"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-063"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-110"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-112"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-158"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-123"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-125"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-064"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-115"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-092"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-145"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-080"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-019"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-043"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-050"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-116"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-133"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-105"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-086"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-269"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-018"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-088"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-086"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-007"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-138"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-005"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-047"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-191"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-027"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-107"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-239"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-140"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-099"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-062"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_biology-021"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-138"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-031"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-010"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-168"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "medical_genetics-087"
+  }
+ ],
+ "tune": [
+  {
+   "dataset": "medqa",
+   "qid": "0939"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0898"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0069"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0959"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1186"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0135"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0630"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0892"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0601"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0238"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0396"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "1048"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0544"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0945"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0471"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0157"
+  },
+  {
+   "dataset": "medqa",
+   "qid": "0969"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "80d140b3-ecea-49ed-a805-775b3f067383"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "5907e711-096f-4251-aea5-042f65debd5b"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "635aedc6-993c-483d-a192-04e327b6a438"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "82356aae-5bd4-4503-acab-5f70c0db6bee"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ba74314a-2adf-4b6a-8c74-2c8c7f5b641f"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "e0471ba9-d328-4924-b5e1-6d036b3005b6"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "24c43902-b574-4f4a-8bb8-6f5a9d5c4880"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "149f4170-803d-4034-acb3-776c0abd48b5"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "b4c3fa06-01fe-4c3c-8521-25299a221d43"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "a629e297-c858-4665-8991-b4c49606bf38"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ad7de085-c01b-48bf-a1fe-fc7a33dab3d2"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c81737c5-c5eb-4b37-94c9-492808675a80"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "78b95ab4-b15f-4942-b618-8b36e946a5d0"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "7d79778c-de93-4463-b0d4-13ae234adaa8"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "39dea240-7448-438e-a215-545b98c8ef65"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "c87fcef2-1b7d-44e2-85c0-618b956f675e"
+  },
+  {
+   "dataset": "medmcqa",
+   "qid": "ddb3f2a6-295a-4d4b-8478-5c15049b62a8"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-007"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-105"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-060"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-167"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-205"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-257"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-085"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-114"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-000"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-081"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "professional_medicine-079"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-022"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "anatomy-082"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "college_medicine-143"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-068"
+  },
+  {
+   "dataset": "mmlu",
+   "qid": "clinical_knowledge-250"
+  }
+ ]
+}
